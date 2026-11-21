@@ -1,0 +1,23 @@
+{
+  "id": "@openpen/attention-box",
+  "name": "Attention Box",
+  "version": "1.0.0",
+  "author": "OpenPen",
+  "description": "Drag out a coloured frame that holds for two seconds and then fades on its own, to steer viewers to one area of the screen; agents can draw one through OpenPen's MCP endpoint.",
+  "descriptionLocalized": {
+    "zh-Hant": "拖出彩色外框把觀眾視線帶到畫面某一塊，停兩秒後自動淡出，不用手動清除。",
+    "zh-Hans": "拖出彩色外框把观众视线带到画面某一块，停两秒后自动淡出，不用手动清除。"
+  },
+  "icon": ".github/marketplace/icon.png",
+  "screenshots": [
+    {
+      "src": ".github/marketplace/cover.png",
+      "alt": "An amber attention box frames the Jun row of a sign-up table while a blue one fades, with the options panel open."
+    }
+  ],
+  "minAppVersion": "1.7.0",
+  "renderer": "dist/renderer.js",
+  "changelog": [
+    "1.0.0: First release. Drag out an attention box that holds, then fades; auto colour, border colour and width, keep mode and dim outside in the control-bar panel; hold and fade time in Settings; shortcuts to remove the last box, clear all boxes and switch colour; agents can draw a box through OpenPen's MCP endpoint. Requires OpenPen 1.7.0 or later."
+  ]
+}

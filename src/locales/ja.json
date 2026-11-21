@@ -1,0 +1,32 @@
+{
+  "name": "注目枠",
+  "description": "色付きの枠をドラッグで描き、少し表示したあと自動でフェードアウトします。",
+  "tool": "注目枠",
+  "options": {
+    "label": "注目枠のオプション",
+    "autoColor": "色を自動で変える",
+    "color": "枠の色",
+    "lineWidth": "枠の太さ",
+    "fadeOut": "離したらフェード",
+    "dimOutside": "枠の外を暗く"
+  },
+  "settings": {
+    "holdSeconds": "表示時間",
+    "holdSecondsSub": "フェード前に枠を表示する秒数",
+    "fadeSeconds": "フェード時間",
+    "fadeSecondsSub": "フェードにかかる秒数",
+    "seconds": "{n} 秒"
+  },
+  "colors": {
+    "red": "赤",
+    "orange": "オレンジ",
+    "amber": "黄",
+    "emerald": "緑",
+    "blue": "青",
+    "indigo": "藍",
+    "pink": "ピンク"
+  },
+  "mcp": {
+    "drawTitle": "注目枠を描く"
+  }
+}

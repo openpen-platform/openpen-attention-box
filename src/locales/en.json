@@ -1,0 +1,32 @@
+{
+  "name": "Attention Box",
+  "description": "Drag out a coloured frame that holds for a moment, then fades on its own.",
+  "tool": "Attention Box",
+  "options": {
+    "label": "Attention box options",
+    "autoColor": "Auto colour",
+    "color": "Border colour",
+    "lineWidth": "Border width",
+    "fadeOut": "Fade after release",
+    "dimOutside": "Dim outside"
+  },
+  "settings": {
+    "holdSeconds": "Hold time",
+    "holdSecondsSub": "Seconds the box stays before fading",
+    "fadeSeconds": "Fade time",
+    "fadeSecondsSub": "Seconds the fade takes",
+    "seconds": "{n} s"
+  },
+  "colors": {
+    "red": "Red",
+    "orange": "Orange",
+    "amber": "Amber",
+    "emerald": "Emerald",
+    "blue": "Blue",
+    "indigo": "Indigo",
+    "pink": "Pink"
+  },
+  "mcp": {
+    "drawTitle": "Draw an attention box"
+  }
+}

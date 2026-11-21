@@ -1,0 +1,32 @@
+{
+  "name": "圈選框",
+  "description": "拖出彩色外框，停一下後自動淡出。",
+  "tool": "圈選框",
+  "options": {
+    "label": "圈選框選項",
+    "autoColor": "自動換色",
+    "color": "框線顏色",
+    "lineWidth": "框線粗細",
+    "fadeOut": "放開後淡出",
+    "dimOutside": "框外變暗"
+  },
+  "settings": {
+    "holdSeconds": "停留時間",
+    "holdSecondsSub": "淡出前框停住的秒數",
+    "fadeSeconds": "淡出時間",
+    "fadeSecondsSub": "框淡出所需的秒數",
+    "seconds": "{n} 秒"
+  },
+  "colors": {
+    "red": "紅",
+    "orange": "橙",
+    "amber": "黃",
+    "emerald": "綠",
+    "blue": "藍",
+    "indigo": "靛",
+    "pink": "粉紅"
+  },
+  "mcp": {
+    "drawTitle": "畫圈選框"
+  }
+}
