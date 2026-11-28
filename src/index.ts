@@ -73,7 +73,7 @@ const deps = { store: boxStore, settings: currentSettings, colors: colorCycle }
 
 export default defineModule({
   id: MODULE_ID,
-  version: '1.0.0',
+  version: '1.0.1',
   settingsSchema,
   mcpGuide: ATTENTION_BOX_MCP_GUIDE,
 
