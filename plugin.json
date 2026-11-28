@@ -13,6 +13,10 @@
     {
       "src": ".github/marketplace/cover.png",
       "alt": "An amber attention box frames the Jun row of a sign-up table while a blue one fades, with the options panel open."
+    },
+    {
+      "src": ".github/readme-demo.gif",
+      "alt": "An attention box frames the W6 dip in a weekly sign-ups chart, then a box in another colour frames the tops of the W7 and W8 bars. Both boxes fade on their own."
     }
   ],
   "minAppVersion": "1.7.0",

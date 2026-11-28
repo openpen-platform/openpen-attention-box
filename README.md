@@ -6,6 +6,12 @@ Drag out a coloured frame around an area of the screen to steer the audience's
 eyes there. The frame holds for a moment and then fades on its own, so there is
 nothing to clean up while you record or present.
 
+<p align="center">
+  <img src=".github/readme-demo.gif" alt="OpenPen Attention Box: a box is dragged around the W6 dip in a weekly sign-ups chart, holds, and fades on its own; a second box in another colour then frames the tops of the W7 and W8 bars and fades the same way" width="800" />
+</p>
+
+<p align="center"><sub>Background: reveal.js by Hakim El Hattab and contributors (https://revealjs.com), MIT License (https://opensource.org/license/mit), with a chart drawn by Chart.js (https://www.chartjs.org), MIT License. The data is fictional.</sub></p>
+
 ## Install
 
 Requires OpenPen 1.7.0 or later.
